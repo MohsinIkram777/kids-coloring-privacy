@@ -1,0 +1,28 @@
+<svg width="62" height="59" viewBox="0 0 62 59" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_palette)">
+<ellipse cx="31" cy="29.8518" rx="25" ry="23.1481" fill="url(#paint0_linear_palette)"/>
+</g>
+<ellipse cx="31" cy="25.2222" rx="25" ry="22.2222" fill="url(#paint1_linear_palette)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M31 13.5C23.8 13.5 18 18.9 18 25.5C18 32.1 23.8 37.5 31 37.5C32.7 37.5 34 36.2 34 34.5C34 33.7 33.7 33 33.2 32.5C32.7 32 32.4 31.3 32.4 30.5C32.4 28.8 33.7 27.5 35.4 27.5H38C41.3 27.5 44 24.8 44 21.5C44 17 38.2 13.5 31 13.5ZM23.5 24.5C22.4 24.5 21.5 23.6 21.5 22.5C21.5 21.4 22.4 20.5 23.5 20.5C24.6 20.5 25.5 21.4 25.5 22.5C25.5 23.6 24.6 24.5 23.5 24.5ZM27.5 19.5C26.4 19.5 25.5 18.6 25.5 17.5C25.5 16.4 26.4 15.5 27.5 15.5C28.6 15.5 29.5 16.4 29.5 17.5C29.5 18.6 28.6 19.5 27.5 19.5ZM34.5 19.5C33.4 19.5 32.5 18.6 32.5 17.5C32.5 16.4 33.4 15.5 34.5 15.5C35.6 15.5 36.5 16.4 36.5 17.5C36.5 18.6 35.6 19.5 34.5 19.5ZM38.5 24.5C37.4 24.5 36.5 23.6 36.5 22.5C36.5 21.4 37.4 20.5 38.5 20.5C39.6 20.5 40.5 21.4 40.5 22.5C40.5 23.6 39.6 24.5 38.5 24.5Z" fill="white" stroke="#27005C" stroke-width="0.925926"/>
+<defs>
+<filter id="filter0_d_palette" x="0.166667" y="0.87028" width="61.6667" height="57.9631" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="0.925926" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_palette"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.4537"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.15 0 0 0 0 0.0 0 0 0 0 0.36 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_palette"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_palette" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_palette" x1="31" y1="6.70361" x2="31" y2="52.9999" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5208B5"/>
+<stop offset="1" stop-color="#370080"/>
+</linearGradient>
+<linearGradient id="paint1_linear_palette" x1="31" y1="3" x2="31" y2="47.4444" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9C4DFF"/>
+<stop offset="1" stop-color="#630ED4"/>
+</linearGradient>
+</defs>
+</svg>
