@@ -1,0 +1,34 @@
+<svg width="62" height="59" viewBox="0 0 62 59" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_voice)">
+<ellipse cx="31" cy="29.8518" rx="25" ry="23.1481" fill="url(#paint0_linear_voice)"/>
+</g>
+<ellipse cx="31" cy="25.2222" rx="25" ry="22.2222" fill="url(#paint1_linear_voice)"/>
+<g transform="translate(31 25.2) scale(1.26) translate(-31 -25.5)">
+<rect x="25.5" y="13.5" width="11" height="16.5" rx="5.5" fill="white" stroke="#27005C" stroke-width="1.1"/>
+<path d="M21.5 24.5C21.5 29.7 25.8 33.8 31 33.8C36.2 33.8 40.5 29.7 40.5 24.5" stroke="#27005C" stroke-width="4.4" stroke-linecap="round"/>
+<path d="M21.5 24.5C21.5 29.7 25.8 33.8 31 33.8C36.2 33.8 40.5 29.7 40.5 24.5" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M31 33.8V38.2M26 38.2H36" stroke="#27005C" stroke-width="4.4" stroke-linecap="round"/>
+<path d="M31 33.8V38.2M26 38.2H36" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<defs>
+<filter id="filter0_d_voice" x="0.166667" y="0.87028" width="61.6667" height="57.9631" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="0.925926" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_voice"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.4537"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.15 0 0 0 0 0.0 0 0 0 0 0.36 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_voice"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_voice" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_voice" x1="31" y1="6.70361" x2="31" y2="52.9999" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5208B5"/>
+<stop offset="1" stop-color="#370080"/>
+</linearGradient>
+<linearGradient id="paint1_linear_voice" x1="31" y1="3" x2="31" y2="47.4444" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9C4DFF"/>
+<stop offset="1" stop-color="#630ED4"/>
+</linearGradient>
+</defs>
+</svg>
